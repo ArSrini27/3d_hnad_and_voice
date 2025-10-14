@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3D Hand & Voice Controller</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<canvas id="bg-animation"></canvas>
+
+<div id="header">
+    <h1>3D Hand & Voice Controller</h1>
+</div>
+
+<div id="controls-panel">
+    <button id="voice-btn">🎤 Voice Control</button>
+    
+    <div id="mode-indicator" class="active-gesture">Mode: Gesture</div>
+    <div id="gesture-display">Gesture: Halt</div>
+</div>
+
+<script type="module" src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
